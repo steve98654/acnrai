@@ -3,21 +3,21 @@ import Base from '../layouts/Base.astro';
 import Chevron from '../components/Chevron.astro';
 import Mark from '../components/Mark.astro';
 
-const PDF = '/onepager/ACN_RAI_One-Pager.pdf';
+const PDF = '/onepager/RAI_One_Pager.pdf';
 const PREVIEW = '/onepager/preview.png';
-const THREE = '/threepager/ACN_RAI_Three-Pager.pdf';
+const THREE = '/threepager/RAI_Three_Pager.pdf';
 const THREE_PAGES = [1, 2, 3].map((n) => `/threepager/page-${n}.png`);
 ---
 <Base
-  title="One Pager | Accenture and Faculty Responsible AI"
-  description="Defensible AI, by design: the Accenture and Faculty one pager."
+  title="One Pager | Faculty Responsible AI"
+  description="Defensible AI, by design: the Faculty one pager."
 >
   <section class="top grid-bg" aria-labelledby="op-title">
     <Mark name="integral" class="top__chev" />
     <div class="wrap top__in">
       <p class="kicker reveal">One Pager</p>
       <h1 class="display h1 h1--page reveal" id="op-title">The offer, on one page.</h1>
-      <p class="lede reveal">Defensible AI, by design. The whole Accenture and Faculty offer in a single sheet to read, print or share.</p>
+      <p class="lede reveal">Defensible AI, by design. The whole Faculty offer in a single sheet to read, print or share.</p>
       <div class="top__cta reveal">
         <a class="btn btn--primary" href={PDF} download>Download PDF</a>
         <a class="btn" href={PDF} target="_blank" rel="noopener">Open in a new tab ↗</a>
@@ -29,7 +29,7 @@ const THREE_PAGES = [1, 2, 3].map((n) => `/threepager/page-${n}.png`);
   <section class="sec sec--mist sheet" aria-label="One pager">
     <div class="wrap">
       <a class="sheet__page reveal" href={PDF} target="_blank" rel="noopener" aria-label="Open the one pager PDF">
-        <img src={PREVIEW} width="1700" height="2200" alt="The Accenture and Faculty Responsible AI one pager" loading="eager" decoding="async" />
+        <img src={PREVIEW} width="1700" height="2200" alt="The Faculty Responsible AI one pager" loading="eager" decoding="async" />
       </a>
       <p class="mono sheet__meta">PDF / 1 page / US Letter / 144 KB</p>
     </div>
@@ -69,14 +69,14 @@ const THREE_PAGES = [1, 2, 3].map((n) => `/threepager/page-${n}.png`);
 
   .sheet { padding: clamp(48px, 7vw, 96px) 0; }
   .sheet__page { display: block; max-width: 880px; margin: 0 auto; background: #fff; box-shadow: 0 1px 0 var(--rule), 0 24px 64px rgba(9, 9, 11, 0.18); transition: box-shadow 0.25s, transform 0.25s; }
-  .sheet__page:hover { box-shadow: 0 0 0 1.5px var(--purple), 0 28px 72px rgba(9, 9, 11, 0.22); transform: translateY(-2px); }
+  .sheet__page:hover { box-shadow: 0 0 0 1.5px var(--accent), 0 28px 72px rgba(9, 9, 11, 0.22); transform: translateY(-2px); }
   .sheet__page img { display: block; width: 100%; height: auto; }
   .three { padding: clamp(64px, 9vw, 120px) 0; }
   .three__in { display: grid; gap: clamp(32px, 4vw, 48px); }
   .three__head { display: grid; gap: 20px; }
   .three__pages { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(12px, 2vw, 24px); }
   .three__page { display: block; border: 1px solid #27272a; transition: border-color 0.25s, transform 0.25s; }
-  .three__page:hover { border-color: var(--purple); transform: translateY(-2px); }
+  .three__page:hover { border-color: var(--accent); transform: translateY(-2px); }
   .three__page img { display: block; width: 100%; height: auto; }
   @media (max-width: 760px) { .three__pages { grid-template-columns: 1fr; max-width: 520px; } }
   .sheet__meta { text-align: center; margin-top: 20px; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--grey); }

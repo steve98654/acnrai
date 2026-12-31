@@ -12,9 +12,9 @@ export const PRC_FULL = 'Policy, Risk & Controls';
 export const DRAFT = false;
 
 export const meta = {
-  title: 'Defensible AI, by design | Accenture and Faculty',
+  title: 'Defensible AI, by design | Faculty',
   description:
-    'Assess, govern and red team the AI you already run. One Accenture and Faculty team, across Google, Anthropic and OpenAI models.',
+    'Assess, govern and red team the AI you already run. Built on Faculty’s evaluation and red teaming work, across Google, Anthropic and OpenAI models.',
 };
 
 export const nav = [
@@ -74,10 +74,6 @@ export const offer = [
 ];
 
 export const brings = [
-  {
-    who: 'Accenture brings',
-    body: 'Delivery at scale, industry depth, risk and regulatory practice, and alliances with the model providers.',
-  },
   {
     who: 'Faculty brings',
     body: 'Frontier AI safety science, model evaluation and red teaming expertise, and decision grade data science.',
@@ -173,10 +169,10 @@ export const cadence = [
 
 // Gantt rows: start and end in months (0–6).
 export const roadmap = [
-  { label: 'Current state assessment', start: 0, end: 0.55, tone: 'purple', note: 'Fable rapid eval readout' },
+  { label: 'Current state assessment', start: 0, end: 0.55, tone: 'red', note: 'Fable rapid eval readout' },
   { label: 'Governance design', start: 0.5, end: 1.8, tone: 'deep' },
   { label: `${PRC} build and rollout`, start: 1.4, end: 4.2, tone: 'ink' },
-  { label: 'Red teaming and continuous eval', start: 1.0, end: 6, tone: 'purple' },
+  { label: 'Red teaming and continuous eval', start: 1.0, end: 6, tone: 'red' },
   { label: 'Tooling, monitoring, training', start: 2.0, end: 5.5, tone: 'grey' },
 ];
 
@@ -184,7 +180,7 @@ export const nextSteps = [
   { week: 1, n: '01', title: 'Confirm sponsor and use cases', owner: 'Client sponsor' },
   { week: 1, n: '02', title: `Agree scope, risk appetite, ${PRC}`, owner: 'Joint team' },
   { week: 2, n: '03', title: 'Share models and policies', owner: 'Client AI office' },
-  { week: 2, n: '04', title: 'Launch the Fable rapid eval', owner: 'Accenture, Faculty' },
+  { week: 2, n: '04', title: 'Launch the Fable rapid eval', owner: 'Delivery team, Faculty' },
   { week: 3, n: '—', title: 'Rapid eval in flight', owner: 'Tests generated, run and graded; findings verified by Faculty' },
   { week: 4, n: '05', title: 'Executive readout and governance design workshop', owner: 'Joint team' },
 ];
@@ -214,14 +210,8 @@ export const history: {
     logo: 'google',
     name: 'Google',
     model: 'Gemini',
-    summary: 'Red teaming and evaluation of generative AI in an enterprise HR setting, alongside safety evaluation of Gemini.',
+    summary: 'Safety evaluation connected to Gemini, through Faculty’s frontier model work.',
     items: [
-      {
-        when: 'Accenture',
-        who: 'Accenture Responsible AI',
-        title: 'Google HR red teaming and evaluations',
-        body: 'Red teaming and evaluation of generative AI used in Google’s HR processes.',
-      },
       {
         when: 'Gemini 4',
         who: 'Faculty',
@@ -253,7 +243,7 @@ export const history: {
       },
       {
         when: 'Today',
-        who: 'Accenture and Faculty',
+        who: 'Faculty',
         title: 'Claude Fable rapid evaluation',
         body: 'Claude Fable writes, runs and grades the test suites in our two week rapid evaluation; Faculty scientists verify high severity findings.',
       },
@@ -294,7 +284,6 @@ export const facultyFacts = [
 // on click, and `mailImg` is a rendered image of the address for display.
 // Regenerate the image with: node scripts/email-image.mjs <address> <out.png>
 export const contacts: { firm: string; name?: string; title?: string; mail?: string; mailImg?: string }[] = [
-  { firm: 'Accenture', name: 'Kedus Bekele', mail: 'bW9jLmVydXRuZWNjYUBlbGVrZWIuc3VkZWs=', mailImg: '/contact/kedus.png' },
 ];
 
 // Landing page "how it works" strip under the hero.

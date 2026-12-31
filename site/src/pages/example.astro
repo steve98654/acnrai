@@ -11,7 +11,7 @@ const maxHigh = Math.max(...openHigh.map((o) => o.v));
 const maxVec = Math.max(...redTeam.vectors.map((v) => v.found), 1);
 ---
 <Base
-  title="Worked example | Accenture and Faculty Responsible AI"
+  title="Worked example | Faculty Responsible AI"
   description="A fictitious financial services group taken through assessment, governance, red teaming and monitoring."
 >
   <!-- Hero -->
@@ -205,7 +205,7 @@ const maxVec = Math.max(...redTeam.vectors.map((v) => v.found), 1);
               const x = 14 + i * 58;
               return (
                 <g>
-                  <rect x={x} y={160 - h} width="40" height={h} fill={i === openHigh.length - 1 ? 'var(--purple)' : '#3f3f46'} />
+                  <rect x={x} y={160 - h} width="40" height={h} fill={i === openHigh.length - 1 ? 'var(--accent)' : '#3f3f46'} />
                   <text x={x + 20} y={152 - h} text-anchor="middle" class="chart__v">{o.v}</text>
                   <text x={x + 20} y={184} text-anchor="middle" class="chart__m">{o.m.replace('M', 'Month ')}</text>
                 </g>
@@ -259,7 +259,7 @@ const maxVec = Math.max(...redTeam.vectors.map((v) => v.found), 1);
   .top__in { position: relative; display: grid; gap: 28px; justify-items: start; padding-top: clamp(140px, 20vh, 200px); padding-bottom: clamp(64px, 9vw, 112px); }
   :global(.top__chev) { position: absolute; right: clamp(-60px, 6vw, 120px); bottom: 48px; height: clamp(220px, 40vh, 440px); width: auto; }
   @media (max-width: 900px) { :global(.top__chev) { opacity: 0.32; right: -50px; } }
-  .fict { font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; border: 1px solid var(--purple); color: #fff; padding: 6px 12px; }
+  .fict { font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; border: 1px solid var(--accent); color: #fff; padding: 6px 12px; }
 
   .profile { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 7vw, 120px); align-items: start; }
   @media (max-width: 900px) { .profile { grid-template-columns: 1fr; } }
@@ -270,13 +270,13 @@ const maxVec = Math.max(...redTeam.vectors.map((v) => v.found), 1);
   .facts dt { font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--grey); padding-top: 3px; }
   .facts dd { margin: 0; }
   @media (max-width: 520px) { .facts div { grid-template-columns: 1fr; gap: 4px; } }
-  .trigger { border-left: 4px solid var(--purple); padding: 8px 0 8px 28px; }
+  .trigger { border-left: 4px solid var(--accent); padding: 8px 0 8px 28px; }
   .trigger__q { margin-top: 16px; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.2; }
 
   .journey { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
   .journey a { display: grid; gap: 10px; padding: 26px; border: 1px solid var(--grid); min-height: 220px; align-content: start; transition: border-color 0.2s, background 0.2s; }
-  .journey a:hover { border-color: var(--purple); background: rgba(161, 0, 255, 0.06); }
-  .journey li:first-child a { background: var(--purple); border-color: var(--purple); }
+  .journey a:hover { border-color: var(--accent); background: rgba(117, 0, 20, 0.06); }
+  .journey li:first-child a { background: var(--red); border-color: var(--red); }
   .journey__n { font-size: 13px; letter-spacing: 0.2em; color: var(--silver); }
   .journey li:first-child .journey__n { color: #fff; }
   .journey__s { font-size: clamp(30px, 3vw, 40px); margin-top: auto; padding-top: 40px; }
@@ -293,7 +293,7 @@ const maxVec = Math.max(...redTeam.vectors.map((v) => v.found), 1);
 
   .kpis { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1.5px solid var(--ink); margin-bottom: clamp(56px, 7vw, 88px); }
   .kpis li { display: grid; gap: 8px; padding: 24px 20px 0 0; }
-  .kpis__v { font-size: clamp(36px, 4vw, 52px); line-height: 1; color: var(--purple); }
+  .kpis__v { font-size: clamp(36px, 4vw, 52px); line-height: 1; color: var(--accent); }
   .kpis__k { color: var(--grey); font-size: 16px; }
   .kpis--dark { border-color: #fff; }
   .kpis--dark .kpis__k { color: var(--silver); }
@@ -306,18 +306,18 @@ const maxVec = Math.max(...redTeam.vectors.map((v) => v.found), 1);
   .mat li { display: grid; grid-template-columns: 170px 1fr 52px; gap: 16px; align-items: center; }
   .mat__d { font-size: 16px; }
   .mat__track { position: relative; height: 14px; background: var(--mist); }
-  .mat__now { position: absolute; inset: 0 auto 0 0; background: var(--purple); }
+  .mat__now { position: absolute; inset: 0 auto 0 0; background: var(--accent); }
   .mat__tgt { position: absolute; top: -5px; bottom: -5px; width: 0; border-left: 2px dashed var(--ink); }
   .mat__v { font-size: 13px; color: var(--grey); text-align: right; }
   @media (max-width: 520px) { .mat li { grid-template-columns: 1fr 48px; } .mat__d { grid-column: 1 / -1; } }
   .legend { margin-top: 16px; display: flex; gap: 10px; align-items: center; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; }
-  .sw { width: 18px; height: 8px; background: var(--purple); display: inline-block; }
+  .sw { width: 18px; height: 8px; background: var(--accent); display: inline-block; }
   .sw--t { background: none; width: 0; height: 14px; border-left: 2px dashed var(--ink); margin-left: 14px; }
 
   .find { margin-top: 20px; }
   .find li { display: grid; grid-template-columns: 82px 1fr; gap: 12px; padding: 16px 0; border-top: 1px solid var(--rule); font-size: 17px; line-height: 1.4; }
   .sev { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; padding: 3px 8px; height: fit-content; text-align: center; }
-  .sev--high { background: var(--purple); color: #fff; }
+  .sev--high { background: var(--red); color: #fff; }
   .sev--medium { background: var(--mist); color: var(--ink); }
 
   .tablewrap { overflow-x: auto; }
@@ -335,7 +335,7 @@ const maxVec = Math.max(...redTeam.vectors.map((v) => v.found), 1);
   .fta__o { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--grey); }
   :global(.fta__chev) { width: 9px; height: 14px; }
   @media (max-width: 760px) { .fta__row { grid-template-columns: 1fr; gap: 4px; } .fta__row > span:nth-child(2) { display: none; } }
-  .council { margin-top: clamp(56px, 7vw, 88px); padding: 32px; background: var(--ink); color: #fff; }
+  .council { margin-top: clamp(56px, 7vw, 88px); padding: 32px; background: var(--ink); color: #fff; --accent: var(--tint); }
   .council dl { margin: 18px 0 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
   .council dt { font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--silver); margin-bottom: 8px; }
   .council dd { margin: 0; font-size: 17px; }
@@ -344,8 +344,8 @@ const maxVec = Math.max(...redTeam.vectors.map((v) => v.found), 1);
 
   .prc { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 24px; }
   .prc__col { background: #fff; padding: 32px; display: grid; gap: 12px; align-content: start; }
-  .prc__col.is-key { background: var(--purple); color: #fff; }
-  .prc__l { font-size: 56px; line-height: 0.9; color: var(--purple); }
+  .prc__col.is-key { background: var(--red); color: #fff; }
+  .prc__l { font-size: 56px; line-height: 0.9; color: var(--accent); }
   .prc__col.is-key .prc__l { color: #fff; }
   .prc__n { font-size: 40px; line-height: 1; }
   .prc__n span { font-family: var(--sans); font-weight: 400; font-size: 16px; color: var(--grey); }
@@ -356,14 +356,14 @@ const maxVec = Math.max(...redTeam.vectors.map((v) => v.found), 1);
   @media (max-width: 860px) { .prc { grid-template-columns: 1fr; } }
   .sec-wins { margin-top: 48px; }
   .sec-wins ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 16px; }
-  .sec-wins li { display: grid; gap: 6px; border-left: 2px solid var(--purple); padding-left: 16px; }
+  .sec-wins li { display: grid; gap: 6px; border-left: 2px solid var(--accent); padding-left: 16px; }
   .sec-wins .display { font-size: 32px; line-height: 1.05; }
   @media (max-width: 760px) { .sec-wins ul { grid-template-columns: 1fr; } }
 
   .vec { margin-top: 20px; display: grid; gap: 16px; }
   .vec li { display: grid; grid-template-columns: 190px 1fr 28px; gap: 16px; align-items: center; }
   .vec__track { height: 14px; background: #18181b; position: relative; }
-  .vec__bar { position: absolute; inset: 0 auto 0 0; background: var(--purple); }
+  .vec__bar { position: absolute; inset: 0 auto 0 0; background: var(--accent); }
   .vec__n { text-align: right; font-size: 14px; }
   @media (max-width: 520px) { .vec li { grid-template-columns: 1fr 28px; } .vec__t { grid-column: 1 / -1; } }
   .chart { width: 100%; max-width: 460px; height: auto; margin-top: 16px; }
@@ -380,7 +380,7 @@ const maxVec = Math.max(...redTeam.vectors.map((v) => v.found), 1);
   .ba__head .mono { font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--grey); }
   .ba__k { font-size: 17px; }
   .ba__b { font-size: clamp(22px, 2.4vw, 32px); color: var(--grey); }
-  .ba__a { font-size: clamp(22px, 2.4vw, 32px); color: var(--purple); }
+  .ba__a { font-size: clamp(22px, 2.4vw, 32px); color: var(--accent); }
 
   .close__in { display: grid; gap: 28px; padding-top: clamp(88px, 12vw, 160px); padding-bottom: clamp(88px, 12vw, 160px); }
   .close__cta { display: flex; flex-wrap: wrap; gap: 14px; }

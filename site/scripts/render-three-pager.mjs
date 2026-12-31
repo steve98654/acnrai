@@ -19,7 +19,7 @@ await page.goto(src, { waitUntil: 'load' });
 await page.evaluate(() => document.fonts.ready);
 const ok = await page.evaluate(() => ['400 12px "LM Sans"', '600 12px "LM Sans DC"', '12px "LM Mono"'].every((f) => document.fonts.check(f)));
 if (!ok) throw new Error('Latin Modern fonts did not load');
-await page.pdf({ path: path.join(out, 'ACN_RAI_Three-Pager.pdf'), format: 'Letter', printBackground: true, margin: { top: 0, right: 0, bottom: 0, left: 0 } });
+await page.pdf({ path: path.join(out, 'RAI_Three_Pager.pdf'), format: 'Letter', printBackground: true, margin: { top: 0, right: 0, bottom: 0, left: 0 } });
 const pages = await page.$$('.page');
 for (let i = 0; i < pages.length; i++) await pages[i].screenshot({ path: path.join(out, `page-${i + 1}.png`) });
 await browser.close();

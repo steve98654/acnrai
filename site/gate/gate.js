@@ -14,7 +14,7 @@ export const PASSWORD_ENABLED = true;
 
 const COOKIE = 'acnr_auth';
 const MAX_AGE = 60 * 60 * 24 * 30;
-const PUBLIC = [/^\/fonts\//, /^\/favicon\.svg$/, /^\/brand\/cobrand\.svg$/];
+const PUBLIC = [/^\/fonts\//, /^\/favicon\.svg$/, /^\/brand\/lockup\.svg$/];
 
 async function sign(secret, value) {
   const key = await crypto.subtle.importKey('raw', new TextEncoder().encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
@@ -44,7 +44,7 @@ function safeNext(value) {
 
 function page(message, next, status) {
   const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow"><title>Sign in | Accenture and Faculty</title><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="robots" content="noindex, nofollow"><title>Sign in | Faculty</title><link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <style>
 @font-face{font-family:'LM Sans DC';src:url('/fonts/lm-sans-demicond.woff') format('woff');font-weight:600}
 @font-face{font-family:'LM Sans';src:url('/fonts/lm-sans-regular.woff') format('woff')}
@@ -58,12 +58,12 @@ main{position:relative;width:100%;max-width:560px;padding:0 clamp(16px,6vw,72px)
 h1{font-family:'LM Sans DC',sans-serif;font-weight:600;font-size:clamp(40px,7vw,64px);line-height:1.02;margin:28px 0 32px}
 form{display:flex;flex-wrap:wrap;gap:12px}
 input{flex:1 1 220px;height:52px;padding:0 16px;background:#141418;border:1.5px solid #3f3f46;color:#fff;font:inherit;font-size:17px;outline:none}
-input:focus{border-color:#a100ff}
-button{height:52px;padding:0 26px;background:#a100ff;border:0;color:#fff;font-family:'LM Mono',monospace;font-size:13px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
+input:focus{border-color:#e0475f}
+button{height:52px;padding:0 26px;background:#750014;border:0;color:#fff;font-family:'LM Mono',monospace;font-size:13px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
 button:hover{background:#fff;color:#000}
-.m{min-height:24px;margin-top:16px;color:#c27bff;font-size:15px}
+.m{min-height:24px;margin-top:16px;color:#e0475f;font-size:15px}
 </style></head><body>
-<main><img class="logo" src="/brand/cobrand.svg" alt="Accenture and Faculty"><p class="k">Private preview</p>
+<main><img class="logo" src="/brand/lockup.svg" alt="Faculty"><p class="k">Private preview</p>
 <h1>Defensible AI,<br>by design.</h1>
 <form method="post" action="/__login"><input type="hidden" name="next" value="${next.replace(/"/g, '&quot;')}">
 <input type="password" name="password" placeholder="Password" aria-label="Password" autocomplete="current-password" autofocus required>
