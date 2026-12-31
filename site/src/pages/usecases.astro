@@ -6,7 +6,7 @@ import { offerings, useCases } from '../data/usecases';
 const label = Object.fromEntries(offerings.map((o) => [o.key, o]));
 ---
 <Base
-  title="Use cases | Accenture and Faculty Responsible AI"
+  title="Use cases | Faculty Responsible AI"
   description="A gallery of illustrative use cases for current state assessment, governance and red teaming."
 >
   <section class="top grid-bg" aria-labelledby="uc-title">
@@ -143,31 +143,31 @@ const label = Object.fromEntries(offerings.map((o) => [o.key, o]));
   .group { margin-bottom: clamp(64px, 8vw, 104px); }
   .group[hidden] { display: none; }
   .group__head { display: grid; gap: 8px; margin-bottom: 28px; max-width: 760px; }
-  .group__n { font-size: 13px; letter-spacing: 0.22em; color: var(--purple); }
+  .group__n { font-size: 13px; letter-spacing: 0.22em; color: var(--accent); }
 
   .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(268px, 1fr)); gap: 20px; }
 
   /* ---------- baseball card ---------- */
   .card { all: unset; box-sizing: border-box; display: block; width: 100%; aspect-ratio: 5 / 7; perspective: 1400px; cursor: pointer; }
-  .card:focus-visible { outline: 2px solid var(--purple); outline-offset: 4px; }
+  .card:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
   .card__inner { position: relative; display: block; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform 0.7s var(--ease); }
   .card[aria-pressed='true'] .card__inner { transform: rotateY(180deg); }
   .card__face { position: absolute; inset: 0; display: flex; flex-direction: column; backface-visibility: hidden; -webkit-backface-visibility: hidden; overflow: hidden; border: 1px solid #27272a; }
-  .card__front { background: var(--night); color: #fff; }
+  .card__front { background: var(--night); color: #fff; --accent: var(--tint); }
   .card__back { background: #fff; color: var(--ink); transform: rotateY(180deg); border-color: var(--ink); padding: 18px; gap: 10px; }
-  .card:hover .card__front { border-color: var(--purple); }
+  .card:hover .card__front { border-color: var(--accent); }
 
-  .card__band { display: flex; justify-content: space-between; align-items: center; padding: 14px 18px; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; background: var(--purple); color: #fff; }
+  .card__band { display: flex; justify-content: space-between; align-items: center; padding: 14px 18px; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; background: var(--red); color: #fff; }
   .card--govern .card__band { background: var(--deep); }
   .card--redteam .card__band { background: #fff; color: var(--ink); }
   .card__body { display: flex; flex-direction: column; gap: 10px; padding: 20px 18px 0; flex: 1; position: relative; background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px); background-size: 24px 24px; }
-  .card__ind { font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--purple); }
-  .card--govern .card__ind { color: #c27bff; }
+  .card__ind { font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); }
+  .card--govern .card__ind { color: #f2a7b3; }
   .card__title { font-size: clamp(24px, 2vw, 28px); line-height: 1.08; }
   .card__client { color: var(--silver); font-size: 15px; }
   .card__models { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-bottom: 16px; }
   .card__models span { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; border: 1px solid #3f3f46; padding: 3px 8px; background: var(--night); }
-  .card__models .card__wk { border-color: var(--purple); color: #fff; }
+  .card__models .card__wk { border-color: var(--accent); color: #fff; }
 
   .card__stats { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid #27272a; }
   .stat { display: grid; gap: 4px; padding: 14px 12px; border-left: 1px solid #27272a; min-width: 0; }
@@ -179,9 +179,9 @@ const label = Object.fromEntries(offerings.map((o) => [o.key, o]));
   .card__back .card__foot { margin: auto -18px -18px; border-color: var(--rule); }
   .card__turn { display: inline-flex; align-items: center; gap: 6px; color: var(--silver); }
   .card__back .card__turn { color: var(--ink); }
-  .card__turn :global(svg) { width: 5px; height: 8px; fill: var(--purple); }
+  .card__turn :global(svg) { width: 5px; height: 8px; fill: var(--accent); }
 
-  .card__backhead { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--purple); }
+  .card__backhead { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); }
   .card__sys { font-family: var(--display); font-weight: 600; font-size: 17px; line-height: 1.2; padding-bottom: 10px; border-bottom: 1.5px solid var(--ink); }
   .card__row { display: grid; gap: 2px; font-size: 14px; line-height: 1.38; }
   .card__row .mono { font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--grey); }

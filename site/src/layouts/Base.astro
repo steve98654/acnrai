@@ -22,11 +22,11 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta property="og:site_name" content="Accenture and Faculty" />
+    <meta property="og:site_name" content="Faculty" />
     <meta property="og:image" content={new URL('/og.png', Astro.site)} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Defensible AI, by design. Accenture and Faculty, with our GAO Partnerships: Google, Anthropic and OpenAI." />
+    <meta property="og:image:alt" content="Defensible AI, by design. Faculty, with our GAO Partnerships: Google, Anthropic and OpenAI." />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="preload" href="/fonts/lm-sans-demicond.woff" as="font" type="font/woff" crossorigin />
@@ -38,8 +38,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <a class="skip" href="#main">Skip to content</a>
     <header class="nav" data-nav>
       <div class="nav__in wrap">
-        <a class="nav__brand mono" href="/#top" aria-label="Accenture and Faculty, home">
-          <Mark name="cobrand" class="nav__logo" />
+        <a class="nav__brand mono" href="/#top" aria-label="Faculty, home">
+          <Mark name="lockup" class="nav__logo" />
         </a>
         <nav aria-label="Sections">
           <ul class="nav__links">
@@ -55,7 +55,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 
     <footer class="foot">
       <div class="wrap foot__in">
-        <p class="mono foot__brand"><Mark name="cobrand" class="foot__logo" alt="Accenture and Faculty" /><span>Responsible AI / GAO Partnerships</span></p>
+        <p class="mono foot__brand"><Mark name="lockup" class="foot__logo" alt="Faculty" /><span>Responsible AI / GAO Partnerships</span></p>
         <p class="foot__note">
           Two weeks is a target for a standard scope. An evaluation gives evidence on the systems tested; it is not a
           certification. Partner names and marks belong to their owners and are used to show model coverage.
@@ -93,7 +93,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   .nav__links a { color: var(--silver); transition: color 0.2s; padding: 6px 0; }
   .nav__links a:hover { color: #fff; }
   .nav__links a[aria-current="page"] { color: #fff; }
-  .nav__links a.is-cta { color: #fff; border-bottom: 1.5px solid var(--purple); }
+  .nav__links a.is-cta { color: #fff; border-bottom: 1.5px solid var(--accent); }
   .nav__short { display: none; }
   .nav__links a { white-space: nowrap; }
   @media (max-width: 1340px) {

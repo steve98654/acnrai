@@ -6,7 +6,7 @@ import Logo from '../components/Logo.astro';
 import { history, historyQuote, facultyFacts, FACULTY_EVALS_URL } from '../data/site';
 ---
 <Base
-  title="Our history with Google, Anthropic and OpenAI | Accenture and Faculty"
+  title="Our history with Google, Anthropic and OpenAI | Faculty"
   description="Evaluation and red teaming engagements across our GAO Partnerships: Google, Anthropic and OpenAI."
 >
   <section class="top grid-bg" aria-labelledby="hist-title">
@@ -15,7 +15,7 @@ import { history, historyQuote, facultyFacts, FACULTY_EVALS_URL } from '../data/
       <p class="kicker reveal">History / GAO Partnerships</p>
       <h1 class="display h1 h1--page reveal" id="hist-title">Tested with the labs.</h1>
       <p class="lede reveal">
-        Accenture and Faculty have evaluated and red teamed frontier models with Google, Anthropic and OpenAI. This is
+        Faculty has evaluated and red teamed frontier models with Google, Anthropic and OpenAI. This is
         the work behind the method we bring to your AI.
       </p>
       <ul class="top__jump mono reveal">
@@ -97,11 +97,11 @@ import { history, historyQuote, facultyFacts, FACULTY_EVALS_URL } from '../data/
   @media (max-width: 900px) { :global(.top__chev) { opacity: 0.32; right: -50px; } }
   .top__jump { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
   .top__jump a { display: inline-flex; align-items: center; gap: 10px; height: 48px; padding: 0 20px; border: 1px solid #3f3f46; font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; transition: border-color 0.2s, background 0.2s; }
-  .top__jump a:hover { border-color: var(--purple); background: rgba(161, 0, 255, 0.08); }
+  .top__jump a:hover { border-color: var(--accent); background: rgba(117, 0, 20, 0.08); }
 
   .facts { padding: clamp(56px, 7vw, 88px) 0; border-bottom: 1px solid var(--rule); }
   .facts__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(32px, 4vw, 56px); }
-  .facts__k { font-size: clamp(36px, 4vw, 52px); color: var(--purple); line-height: 1; margin-bottom: 12px; }
+  .facts__k { font-size: clamp(36px, 4vw, 52px); color: var(--accent); line-height: 1; margin-bottom: 12px; }
   @media (max-width: 860px) { .facts__grid { grid-template-columns: 1fr; } }
 
   .lab__in { display: grid; grid-template-columns: minmax(260px, 0.8fr) 1.4fr; gap: clamp(40px, 7vw, 120px); align-items: start; }
@@ -116,13 +116,13 @@ import { history, historyQuote, facultyFacts, FACULTY_EVALS_URL } from '../data/
   .tl { position: relative; display: grid; gap: 0; }
   .tl__item { display: grid; grid-template-columns: 110px 1fr; gap: 24px; padding: 32px 0; border-top: 1px solid var(--rule); }
   .tl__item:last-child { border-bottom: 1px solid var(--rule); }
-  .tl__when { font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--purple); padding-top: 4px; }
+  .tl__when { font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); padding-top: 4px; }
   .tl__body { display: grid; gap: 10px; }
   .tl__who { font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--grey); }
   .tl__text { font-size: 18px; max-width: 34em; }
   .tl__meta { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 4px; }
-  .tl__src { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink); border-bottom: 1.5px solid var(--purple); padding-bottom: 2px; }
-  .tl__flag { font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--deep); background: #f1e3ff; padding: 3px 8px; }
+  .tl__src { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink); border-bottom: 1.5px solid var(--accent); padding-bottom: 2px; }
+  .tl__flag { font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--deep); background: #f9e3e6; padding: 3px 8px; }
   @media (max-width: 520px) { .tl__item { grid-template-columns: 1fr; gap: 8px; } }
 
   .quote figure { margin: 0; position: relative; display: grid; gap: 28px; max-width: 980px; }
